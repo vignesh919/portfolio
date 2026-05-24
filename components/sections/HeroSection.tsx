@@ -260,6 +260,7 @@ export default function HeroSection() {
                   src="/images/hero-profile.jpeg"
                   alt="Vignesh Kumar — Web Developer"
                   fill
+                  sizes="(max-width: 1024px) 100vw, 360px"
                   style={{ objectFit: "cover", objectPosition: "center top" }}
                   priority
                 />
